@@ -1122,6 +1122,9 @@ HER058, HER059, HER060, HER061, HER062, HER063, HER064, HER065, HER066, JDG001, 
 - Added LGS459 card printing - update credit: RaphaelDDL
 - Added AMO001-AMO030 card printings - update credit: schubam
 
+11-29-26:
+- Fixed incorrect Type Text for Comet Collision - bugfix credit: schubam
+
 TODO:
 - Added set data for IAR
 - Added card data for IAR - data entry assistance: manwaring, shubam, Aegisworn
