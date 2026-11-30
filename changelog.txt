@@ -1129,5 +1129,10 @@ TODO:
 - Added set data for IAR
 - Added card data for IAR - data entry assistance: manwaring, shubam, Aegisworn
 - Added printing data for IAR000-IAR666
+- Added printing data for 1HB001-1HB027, 1HD001-1HD028, 1HK001-1HK027, 1HR001-1HR026, 1HT001-1HT027, 1HV001-1HV027, ART001-ART002, FAB468, FAB477, FAB491-FAB561, GEM184-GEM220, HER164-HER166, HER175, JDG068-JDG093, LGS449-LGS450, LGS460-LGS470, LSS020, LSS025-LSS033, MPB001-MPB131, SEA010, SPW005-SPW028, and XXX012-XXX022 - update credit: RaphaelDDL
+- Added set data for 1HB, 1HD, 1HK, 1HR, 1HT, 1HV, ART, MPB - update credit: RaphaelDDL
+- Updated image URL for SMP002 - update credit: RaphaelDDL
 - Updated name of Gate to i'Arathael and Tremor of i'Arathael
 - Updated functional text of Hell Hammer, Levia, `Levia, Shadowborne Abomination`
+- Fixed TCGPlayer IDs for EVO061, IAR064-IAR065, IAR113, FAAB4465, KSU004, LGS273, OMN173-OMN174, ROS022, ROS045, ROS045, ROS088, ROS088, ROS133, ROS182, ROS226, SUP210, SUP272-SUP274, and UPR115-UPR117 - bugfix credit: schubam
+- Fixed card associated with HER111-HER112 - bugfix credit: RaphaelDDL
