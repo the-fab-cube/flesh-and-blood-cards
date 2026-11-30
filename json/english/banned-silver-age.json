@@ -1336,6 +1336,30 @@
         "legality_article": "https://fabtcg.com/articles/scheduled-banned-and-restricted-announcement-17-09-26/"
     },
     {
+        "unique_id": "pWfMPQMWJKWmpr7np7R8j",
+        "card_unique_id": "dTKDHwdcrLNPPb6ktczmR",
+        "status_active": false,
+        "date_announced": "2026-10-26T00:00:00.000Z",
+        "date_in_effect": "2026-10-26T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/articles/scheduled-banned-and-restricted-announcement-26-10-26/"
+    },
+    {
+        "unique_id": "9gJqdCMhhKGDGdtcrccdp",
+        "card_unique_id": "tWKN9zRJdgFmpw6pmPmkR",
+        "status_active": false,
+        "date_announced": "2026-10-26T00:00:00.000Z",
+        "date_in_effect": "2026-10-26T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/articles/scheduled-banned-and-restricted-announcement-26-10-26/"
+    },
+    {
+        "unique_id": "mnWMMCFL9T7rz8RNwh9P6",
+        "card_unique_id": "WkDkrkTDzRnqWBh7WHJfh",
+        "status_active": false,
+        "date_announced": "2026-10-26T00:00:00.000Z",
+        "date_in_effect": "2026-10-26T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/articles/scheduled-banned-and-restricted-announcement-26-10-26/"
+    },
+    {
         "unique_id": "7WrnL7WFkfTGhWzpBLDfQ",
         "card_unique_id": "dLdBfMKhPbj8qppT6LgdL",
         "status_active": true,
