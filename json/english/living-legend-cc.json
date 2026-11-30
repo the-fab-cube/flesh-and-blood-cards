@@ -334,5 +334,101 @@
         "date_announced": "2026-07-08T00:00:00.000Z",
         "date_in_effect": "2026-07-10T00:00:00.000Z",
         "legality_article": "https://fabtcg.com/articles/living-legend-victor-goldmane/"
+    },
+    {
+        "unique_id": "tLGQJWKg8cN69pgdz6tMq",
+        "card_unique_id": "LkqQpr7QL8KpnqMh7dHpR",
+        "status_active": true,
+        "date_announced": "2026-10-13T00:00:00.000Z",
+        "date_in_effect": "2026-10-16T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/articles/living-legend-dash-kassai-and-oscilio/"
+    },
+    {
+        "unique_id": "qgmN79mChfkPBzWNQQhjd",
+        "card_unique_id": "tPW6ffbwKnNCWf9hKLKTN",
+        "status_active": true,
+        "date_announced": "2026-10-13T00:00:00.000Z",
+        "date_in_effect": "2026-10-16T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/articles/living-legend-dash-kassai-and-oscilio/"
+    },
+    {
+        "unique_id": "wCcFLWmCmPDWfTM6CRpwB",
+        "card_unique_id": "ffKGNQcWnLkfQD7w66MRL",
+        "status_active": true,
+        "date_announced": "2026-10-13T00:00:00.000Z",
+        "date_in_effect": "2026-10-16T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/articles/living-legend-dash-kassai-and-oscilio/"
+    },
+    {
+        "unique_id": "bPBnhqPkfJBtKNpCLPTtK",
+        "card_unique_id": "PpwQBBjqmBbgBrKMPbbBr",
+        "status_active": true,
+        "date_announced": "2026-10-13T00:00:00.000Z",
+        "date_in_effect": "2026-10-16T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/articles/living-legend-dash-kassai-and-oscilio/"
+    },
+    {
+        "unique_id": "C6gDDbRJh6CfCKKJFMGj7",
+        "card_unique_id": "Bd8JQMtjbmwQ7W6GLt7KL",
+        "status_active": true,
+        "date_announced": "2026-10-13T00:00:00.000Z",
+        "date_in_effect": "2026-10-16T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/articles/living-legend-dash-kassai-and-oscilio/"
+    },
+    {
+        "unique_id": "Rrzj9PdKwwrTTWPcgjCk6",
+        "card_unique_id": "CzwrwtC7LkmK6mchdpzB7",
+        "status_active": true,
+        "date_announced": "2026-10-13T00:00:00.000Z",
+        "date_in_effect": "2026-10-16T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/articles/living-legend-dash-kassai-and-oscilio/"
+    },
+    {
+        "unique_id": "CMRgcMrjKD9N7WgNRCPgc",
+        "card_unique_id": "rzm9GQbbBrrDzLQRcB6kK",
+        "status_active": true,
+        "date_announced": "2026-10-20T00:00:00.000Z",
+        "date_in_effect": "2026-10-23T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/articles/living-legend-fai-arakni/"
+    },
+    {
+        "unique_id": "89z7TcGfdzjBqmGndQcBw",
+        "card_unique_id": "QTkWJ8jqCgbMCTcNpmMmC",
+        "status_active": true,
+        "date_announced": "2026-10-20T00:00:00.000Z",
+        "date_in_effect": "2026-10-23T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/articles/living-legend-fai-arakni/"
+    },
+    {
+        "unique_id": "tnmQkHJbwhfjdHwRbtpg7",
+        "card_unique_id": "RjNJbgTJn7bJrjJHBdfC8",
+        "status_active": true,
+        "date_announced": "2026-10-20T00:00:00.000Z",
+        "date_in_effect": "2026-10-23T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/articles/living-legend-fai-arakni/"
+    },
+    {
+        "unique_id": "rbp8nDjcb6zbmbM8MCpGq",
+        "card_unique_id": "jqRDtJRT9rF7rwC6pdfJD",
+        "status_active": true,
+        "date_announced": "2026-10-20T00:00:00.000Z",
+        "date_in_effect": "2026-10-23T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/articles/living-legend-fai-arakni/"
+    },
+    {
+        "unique_id": "bBq6gLM6JkbctjLgKczp7",
+        "card_unique_id": "HRtHpngjPbHNKCFMbJw7m",
+        "status_active": true,
+        "date_announced": "2026-10-27T00:00:00.000Z",
+        "date_in_effect": "2026-10-30T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/articles/living-legend-cindra/"
+    },
+    {
+        "unique_id": "7RR6cKHDzfr8CGCD8W7cm",
+        "card_unique_id": "kcf6QQMkQC8Mw9DBk78KN",
+        "status_active": true,
+        "date_announced": "2026-10-27T00:00:00.000Z",
+        "date_in_effect": "2026-10-30T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/articles/living-legend-cindra/"
     }
 ]

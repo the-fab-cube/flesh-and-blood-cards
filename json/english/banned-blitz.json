@@ -534,5 +534,365 @@
         "date_announced": "2025-09-01T00:00:00.000Z",
         "date_in_effect": "2025-09-01T00:00:00.000Z",
         "legality_article": "https://fabtcg.com/en/articles/scheduled-banned-and-restricted-announcement-01-09-25/"
+    },
+    {
+        "unique_id": "H8WTLQndqTBkdLL6tmjgQ",
+        "card_unique_id": "9bQFfTFGQWJFWrcJnfQgz",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "hpfKmMjpBhQbMgJNjR6DP",
+        "card_unique_id": "Nhmj8MBNCmWFC68JkhkNC",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "tJJQRf6pkNkkmmKrmjrQB",
+        "card_unique_id": "hJt6FwT8mhQbcWQLzgHMT",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "DzHTM8CfnbBRBjzH6rGKf",
+        "card_unique_id": "HkDzFgnhCBGn6K9w7RWtC",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "MchqqRQPpMdWcPkGk6f66",
+        "card_unique_id": "TJdbQPDBpnLGpNmmN7fhg",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "kfDzQt8J89CtDbztfcFHm",
+        "card_unique_id": "w77m97tB9GPDzK6ccgkjr",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "FDwFkMW7qfhKHwm68TBBb",
+        "card_unique_id": "QnKbrhtk7HFcckCBbFmkt",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "TckpDnwnzfjnkpGBNJmdC",
+        "card_unique_id": "phCFwdjG8dKDCmr7d7F7M",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "DQtW9gjCqH9wzf6Pw7hBJ",
+        "card_unique_id": "666mgFjKrrLQhdkpGzNzf",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "mwf68WWjwqMb9FPwRFNJH",
+        "card_unique_id": "wj7qpMrzMjDbn8tmtfPL7",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "MFFm9GwRWkLWdLTP76gDC",
+        "card_unique_id": "FfHKcc6HWkdkbC76BwgqQ",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "gMbPnM8q6MddfHhgWQrhN",
+        "card_unique_id": "Tb8rJqp6nH9FhDQgNMgpH",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "hMzd98D7kmLqWBk8JG99f",
+        "card_unique_id": "pBLw878jHjmLBLBbtpk6W",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "TjNhQ6dqNMjTHphPkndft",
+        "card_unique_id": "nGHhHDgKmGgb7gjwWjHJF",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "g69FMdJKhtHWBmLgcWQrp",
+        "card_unique_id": "GBDFTmjdTmgRCdHngGWNR",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "MzcPW8dRzb6WhMbFRPcTz",
+        "card_unique_id": "CrWjLrqtQtppQhQCMt9LH",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "mPnjq7kbwzHQtPQbmgmGT",
+        "card_unique_id": "mGqzLzjTgNjr7qJGMTjtW",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "twWPdLDq9ghNgG8Pt6KMK",
+        "card_unique_id": "jJchLwfJKhdhk8Hw7R6KP",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "FtBkCHwNFdQPtKDrrCgpf",
+        "card_unique_id": "zgkKwhBtRQf9zWz6kpPJR",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "RcccB9GWnpL8pdgpFQWMk",
+        "card_unique_id": "bbGgprKNzmQPQP9P6CQkL",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "dTmKFzHHQjBQnwqGG6NCD",
+        "card_unique_id": "G7bRDqbhCJD76fH77Mfm7",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "bdHHjCLHdbwRbThbfpddp",
+        "card_unique_id": "RMH9HdzcjCWdzLR7qwgbm",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "G6n9JwbC6pzcnm98CTjD8",
+        "card_unique_id": "dPTR67DTztNrb8wdFHnGW",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "fjnk66FFMP9Qkzhg7QC6N",
+        "card_unique_id": "jrHMpbmnF6Hh97PffFzG8",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "gCHfRdQ9B6NBbpzdLmGbd",
+        "card_unique_id": "Ld6twwNTNGTcWFw9rRWfh",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "Ttjw7kDCpg6PHbzwbKWKK",
+        "card_unique_id": "bwtjtjCqP6wTHtkR9HtGh",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "bn9drHGB7JCktKcWWpjW6",
+        "card_unique_id": "cMM8DcmR9zCpcRPwrhbTc",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "BTdpDg6jhD9KWJwFjQjN9",
+        "card_unique_id": "RHqhRWwFMkFRF9dLMkPtw",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "tbtc9zF88wRhpzDpwLbrj",
+        "card_unique_id": "MJFjT8CfpnpjtWTPgjPQ9",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "9J88nw9Rw7tNDkp9c6wj7",
+        "card_unique_id": "nbKRgzWzF87HzTG8TWMBw",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "NmJkdKMFp96THRqhBhngt",
+        "card_unique_id": "CtgLqKpjrGRtLnwbHjd9f",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "7gtG7dLTFC6gtdGD6NJpR",
+        "card_unique_id": "8b9Fj6hL8WbNF6zDgzJFp",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "BKkj9JdngwJfzd6q8qjGH",
+        "card_unique_id": "dgBTMrWQ8F7gTCt6m7ngM",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "qmw8hGWpNdpBHGLwjKrWq",
+        "card_unique_id": "cjBPdpPNhzkzgdRCtKGPG",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "tbgBNmftzGn6db8rhQkFg",
+        "card_unique_id": "KGHgthGPrb9MNrPpNKRpP",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "7QcCBPhWpKLNLHkhJpWpF",
+        "card_unique_id": "CPgdwbjRGNNfKrgPn6ngL",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "KDQgWF9RLTkcDpWCcwPbd",
+        "card_unique_id": "dgBPpWggJ6wkFQG8t9Jqc",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "8gKW6nHWLmH6tkhb6wdmw",
+        "card_unique_id": "DC8RfMDzMnthBkWJgmWpQ",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "PfWNN7FLqnbwpnF7tC9h8",
+        "card_unique_id": "PWbNdrFrhPDk99CRG7QfM",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "PnKWNCwg7PTjcrtpcB8fR",
+        "card_unique_id": "cP6jRNBkfK9L8HzGjgpmw",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "t9j67qddRkcBdTGCNcJ8p",
+        "card_unique_id": "gFm9BtgB7HbP6CkbjG8gC",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "9TKDwHfJrjWwjMqgfzJwk",
+        "card_unique_id": "7c9ChFNmpbPDdgD7DNKth",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "jLFz8fQWNWqJNp8CphjB6",
+        "card_unique_id": "wq9TcGTj79nqfWPtJFdkR",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "NRCBBBKwhCHM8MnH6LPDW",
+        "card_unique_id": "hpMnhtBmjM7zFBTDMkf87",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
+    },
+    {
+        "unique_id": "FTrJR68Gw6nfkQqwRkdbL",
+        "card_unique_id": "Cqr7rhqq8hQPPhpHQBCHr",
+        "status_active": false,
+        "date_announced": "2026-01-01T00:00:00.000Z",
+        "date_in_effect": "2026-01-01T00:00:00.000Z",
+        "legality_article": "https://fabtcg.com/gameplay-formats/blitz/"
     }
 ]
