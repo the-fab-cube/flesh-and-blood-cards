@@ -34,5 +34,6 @@
 * L - Legendary
 * F - Fabled
 * T - Token
+* B - Basic
 * V - Marvel
 * P - Promo
