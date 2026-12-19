@@ -960946,12 +960946,13 @@
         ],
         "traits": [],
         "card_keywords": [
-            "Overpower",
             "Go again"
         ],
         "abilities_and_effects": [],
         "ability_and_effect_keywords": [],
-        "granted_keywords": [],
+        "granted_keywords": [
+            "Overpower"
+        ],
         "removed_keywords": [],
         "interacts_with_keywords": [],
         "functional_text": "As an additional cost to play this, destroy X Runechants you control.\n\nThe next attack action card you play this turn costs {x} less to play and gets +X{p}, **overpower**, and \"When this hits, create X Runechant tokens.\" **Go again**",
@@ -961021,12 +961022,13 @@
         ],
         "traits": [],
         "card_keywords": [
-            "Overpower",
             "Go again"
         ],
         "abilities_and_effects": [],
         "ability_and_effect_keywords": [],
-        "granted_keywords": [],
+        "granted_keywords": [
+            "Overpower"
+        ],
         "removed_keywords": [],
         "interacts_with_keywords": [],
         "functional_text": "As an additional cost to play this, destroy X Runechants you control.\n\nThe next attack action card you play this turn costs {x} less to play and gets +X{p}, **overpower**, and \"When this hits, create X Runechant tokens.\" **Go again**",
