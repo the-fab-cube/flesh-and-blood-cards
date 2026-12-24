@@ -388559,7 +388559,7 @@
         "defense": "3",
         "health": "",
         "intelligence": "",
-        "arcane": "",
+        "arcane": "3",
         "types": [
             "Wizard",
             "Action"
@@ -388623,7 +388623,7 @@
         "defense": "3",
         "health": "",
         "intelligence": "",
-        "arcane": "",
+        "arcane": "3",
         "types": [
             "Wizard",
             "Action"
@@ -388687,7 +388687,7 @@
         "defense": "3",
         "health": "",
         "intelligence": "",
-        "arcane": "",
+        "arcane": "3",
         "types": [
             "Wizard",
             "Action"
@@ -388751,7 +388751,7 @@
         "defense": "3",
         "health": "",
         "intelligence": "",
-        "arcane": "",
+        "arcane": "3",
         "types": [
             "Wizard",
             "Action"
@@ -388815,7 +388815,7 @@
         "defense": "3",
         "health": "",
         "intelligence": "",
-        "arcane": "",
+        "arcane": "2",
         "types": [
             "Wizard",
             "Action"
@@ -388879,7 +388879,7 @@
         "defense": "3",
         "health": "",
         "intelligence": "",
-        "arcane": "",
+        "arcane": "2",
         "types": [
             "Wizard",
             "Action"
@@ -388943,7 +388943,7 @@
         "defense": "3",
         "health": "",
         "intelligence": "",
-        "arcane": "",
+        "arcane": "2",
         "types": [
             "Wizard",
             "Action"
@@ -389007,7 +389007,7 @@
         "defense": "3",
         "health": "",
         "intelligence": "",
-        "arcane": "",
+        "arcane": "2",
         "types": [
             "Wizard",
             "Action"
@@ -389071,7 +389071,7 @@
         "defense": "3",
         "health": "",
         "intelligence": "",
-        "arcane": "",
+        "arcane": "1",
         "types": [
             "Wizard",
             "Action"
@@ -389135,7 +389135,7 @@
         "defense": "3",
         "health": "",
         "intelligence": "",
-        "arcane": "",
+        "arcane": "1",
         "types": [
             "Wizard",
             "Action"
@@ -389199,7 +389199,7 @@
         "defense": "3",
         "health": "",
         "intelligence": "",
-        "arcane": "",
+        "arcane": "1",
         "types": [
             "Wizard",
             "Action"
@@ -389263,7 +389263,7 @@
         "defense": "3",
         "health": "",
         "intelligence": "",
-        "arcane": "",
+        "arcane": "1",
         "types": [
             "Wizard",
             "Action"
