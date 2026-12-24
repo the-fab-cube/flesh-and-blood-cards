@@ -4560,13 +4560,13 @@ Whenever an attack action card you control hits this turn, if its {p} is greater
 If this was **fused**, your next attack this turn gets +1{p}.
 
 **Go again**"	Elemental Runeblade Action				No	No	
-LzzKmcmdQdKhcJkN7zhB7	Foreboding Bolt	Red	1	1		3				Wizard, Action		Opt 1						"Deal 3 arcane damage to target hero.
+LzzKmcmdQdKhcJkN7zhB7	Foreboding Bolt	Red	1	1		3			3	Wizard, Action		Opt 1						"Deal 3 arcane damage to target hero.
 
 **Opt 1**"	Wizard Action						
-cdpfM6bdKzrfhDf6TTwQH	Foreboding Bolt	Yellow	2	1		3				Wizard, Action		Opt 1						"Deal 2 arcane damage to target hero.
+cdpfM6bdKzrfhDf6TTwQH	Foreboding Bolt	Yellow	2	1		3			2	Wizard, Action		Opt 1						"Deal 2 arcane damage to target hero.
 
 **Opt 1**"	Wizard Action						
-wz7pNtnfqfnLjgknJ8n8h	Foreboding Bolt	Blue	3	1		3				Wizard, Action		Opt 1						"Deal 1 arcane damage to target hero.
+wz7pNtnfqfnLjgknJ8n8h	Foreboding Bolt	Blue	3	1		3			1	Wizard, Action		Opt 1						"Deal 1 arcane damage to target hero.
 
 **Opt 1**"	Wizard Action						
 fdTzMwFCfWtRTwC6qDMRt	Forged for War	Yellow	2	2		3				Guardian, Action, Aura		Go again						"**Go again**
